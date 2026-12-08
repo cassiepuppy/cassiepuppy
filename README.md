@@ -1,4 +1,5 @@
-## Hi! I'm cassie • *she/they*
+## Hi! I'm cassie
+#### Your favorite dog's favorite dog
 Currently a student in networking and telecommunications.
 
 ---
